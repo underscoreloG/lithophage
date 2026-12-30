@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#070503">
+<title>Lithophage</title>
+<meta name="claude:search" content="Lithophage is a browser action roguelite. You fly a small mining ship through a pixel-rock planet whose walls close back in on every heartbeat, level up for free weapons and modules that show up on the hull, spend cash on boosts, then break the heart and escape the collapse. Dark, glowing pixel art. A mining or drilling game, also a survivors-like or bullet heaven.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%238a5a06' d='M0 0h16v16H0z'/%3E%3Cpath fill='%23070503' stroke='%23ff9a2e' d='M4.500 2.500h5v2h4v6h-3v3h-6v-2h-2v-6h2z'/%3E%3Ccircle cx='8' cy='8' r='2' fill='%23fff5dc'/%3E%3C/svg%3E">
+<style>/*CSS*/</style>
+</head>
+<body>
+<canvas id="gl"></canvas><canvas id="ov"></canvas>
+<div id="hud" hidden>
+  <div id="top"><div id="lvl">Level 1</div><div id="bar"><i></i></div><canvas id="ecg" width="640" height="88"></canvas><div id="warn"></div></div>
+  <div id="tl"><div id="hull" role="progressbar" aria-label="Hull" aria-valuemin="0" aria-valuemax="100"><svg viewBox="0 0 9 9" shape-rendering="crispEdges" aria-hidden="true"><path d="M1 0h7v1h1v4H8v2H7v1H6v1H3V8H2V7H1V5H0V1h1z" fill="currentColor"/><path d="M4 2h1v2h2v1H5v2H4V5H2V4h2z" fill="#070503"/></svg><div><i></i><i></i></div></div><button id="bshop" class="stair" aria-label="Open the shop"><b id="cash">$0</b><span>Shop<i>[E]</i></span></button><div id="lum"></div><div id="stopn"></div></div>
+  <div id="tr"><button id="bmute" aria-label="Sound"></button><button id="bpause" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M7 5h3v14H7zM14 5h3v14h-3z" fill="currentColor"/></svg></button></div>
+  <div id="load"></div>
+  <canvas id="map" width="164" height="164"></canvas>
+  <button id="bpulse" aria-label="Pulse">PULSE</button>
+  <div id="hint"></div>
+</div>
+<div id="ui"></div>
+<script>
+/*JS*/
+</script>
+</body>
+</html>
